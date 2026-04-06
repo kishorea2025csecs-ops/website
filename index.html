@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>MNN Tutorial Center</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">Login</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <img src="images/banner.jpg" alt="Banner">
+    <div class="hero-text">
+        <h2>Learn Anytime, Anywhere</h2>
+        <p>Join our courses and boost your skills</p>
+        <button onclick="joinNow()">Join Now</button>
+    </div>
+</section>
+
+<section class="courses">
+    <h2>Our Courses</h2>
+    <div class="course-container">
+
+        <div class="card">
+            <img src="images/course1.jpg" alt="">
+            <h3>Web Development</h3>
+            <p>HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="card">
+            <img src="images/course2.jpg" alt="">
+            <h3>Cyber Security</h3>
+            <p>Ethical Hacking Basics</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="login">
+    <h2>Student Login</h2>
+    <form onsubmit="return loginUser()">
+        <input type="email" id="email" placeholder="Enter Email" required>
+        <input type="password" id="password" placeholder="Enter Password" required>
+        <button type="submit">Login</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 MNN Tutorial Center</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
